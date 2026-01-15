@@ -1,0 +1,8 @@
+set(kconfig_env_dirs)
+list(APPEND kconfig_env_dirs ZEPHYR_CMSIS_MODULE_DIR=/Users/rasaili/zephyrproject/deps/modules/hal/cmsis)
+list(APPEND kconfig_env_dirs ZEPHYR_CMSIS_DSP_MODULE_DIR=/Users/rasaili/zephyrproject/deps/modules/lib/cmsis-dsp)
+list(APPEND kconfig_env_dirs ZEPHYR_CMSIS_6_MODULE_DIR=/Users/rasaili/zephyrproject/deps/modules/hal/cmsis_6)
+list(APPEND kconfig_env_dirs ZEPHYR_HAL_STM32_MODULE_DIR=/Users/rasaili/zephyrproject/deps/modules/hal/stm32)
+list(APPEND kconfig_env_dirs ZEPHYR_PERCEPIO_MODULE_DIR=/Users/rasaili/zephyrproject/deps/modules/debug/percepio)
+list(APPEND kconfig_env_dirs ZEPHYR_PICOLIBC_MODULE_DIR=/Users/rasaili/zephyrproject/deps/modules/lib/picolibc)
+list(APPEND kconfig_env_dirs ZEPHYR_SEGGER_MODULE_DIR=/Users/rasaili/zephyrproject/deps/modules/debug/segger)

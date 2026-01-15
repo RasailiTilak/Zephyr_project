@@ -1,0 +1,4 @@
+west:
+  command: /Users/rasaili/zephyrproject/.venv/bin/west build -b nucleo_h753zi -d build
+  topdir: /Users/rasaili/zephyrproject
+  version: 1.5.0

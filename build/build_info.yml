@@ -1,0 +1,48 @@
+cmake:
+  application:
+    configuration-dir: '/Users/rasaili/zephyrproject/my_app'
+    source-dir: '/Users/rasaili/zephyrproject/my_app'
+  board:
+    name: 'nucleo_h753zi'
+    path:
+     - '/Users/rasaili/zephyrproject/deps/zephyr/boards/st/nucleo_h753zi'
+    qualifiers: 'stm32h753xx'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/bindings'
+    files:
+     - '/Users/rasaili/zephyrproject/deps/zephyr/boards/st/nucleo_h753zi/nucleo_h753zi.dts'
+    include-dirs:
+     - '/Users/rasaili/zephyrproject/deps/modules/hal/stm32/dts'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/include'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/include/zephyr'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/common'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/vendor'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/rx'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/x86'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/xtensa'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/sparc'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/riscv'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/posix'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/arm64'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/arm'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts/arc'
+     - '/Users/rasaili/zephyrproject/deps/zephyr/dts'
+  kconfig:
+    files:
+     - '/Users/rasaili/zephyrproject/deps/zephyr/boards/st/nucleo_h753zi/nucleo_h753zi_defconfig'
+     - '/Users/rasaili/zephyrproject/my_app/prj.conf'
+    user-files:
+     - '/Users/rasaili/zephyrproject/my_app/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/Users/rasaili/zephyr-sdk-0.17.4'
+  zephyr:
+    version: '4.3.0'
+    zephyr-base: '/Users/rasaili/zephyrproject/deps/zephyr'
+version: '0.1.0'
+west:
+  command: '/Users/rasaili/zephyrproject/.venv/bin/west build -b nucleo_h753zi -d build'
+  topdir: '/Users/rasaili/zephyrproject'
+  version: '1.5.0'
